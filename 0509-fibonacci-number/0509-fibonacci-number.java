@@ -1,12 +1,15 @@
 class Solution {
     public int fib(int n) {
-        int dp[]=new int[100];
+        int dp[]=new int[3];
         if(n<=1) return n;
-        if (dp[n]!=0){
-            return dp[n];
+        dp[0]=0;
+        dp[1]=1;
+        for(int i=1;i<n;i++){
+            dp[2]=dp[0]+dp[1];
+            dp[0]=dp[1];
+            dp[1]=dp[2];
         }
-        dp[n]=fib(n-1)+fib(n-2);
-        return dp[n];
+        return dp[2];
     }
 }
 
