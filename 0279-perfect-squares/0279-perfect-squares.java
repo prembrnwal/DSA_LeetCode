@@ -1,6 +1,4 @@
-// Time complexity: O(N * sqrt(N))
-// Space complexity: O(N)
-	
+
 class Solution {
     public int numSquares(int n) {
         int[] memo = new int[n + 1];
